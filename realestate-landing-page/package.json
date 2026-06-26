@@ -1,0 +1,15 @@
+{
+  "name": "realestate-landing-page",
+  "version": "1.0.0",
+  "description": "A tiny server that serves the real estate lead-capture landing page over a real localhost address, so its form can successfully send data to the CRM.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
